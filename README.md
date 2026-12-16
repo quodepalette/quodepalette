@@ -35,67 +35,37 @@ Quode Palette is a professional web development studio that creates stunning, hi
 
 **Languages**
 <br/>
-![C](https://img.shields.io/badge/C-0D0D0D?style=flat-square&logo=c&logoColor=7CA4FF)
-![C++](https://img.shields.io/badge/C++-0D0D0D?style=flat-square&logo=cplusplus&logoColor=7CA4FF)
-![C#](https://img.shields.io/badge/C%23-0D0D0D?style=flat-square&logo=csharp&logoColor=7CA4FF)
-![Dart](https://img.shields.io/badge/Dart-0D0D0D?style=flat-square&logo=dart&logoColor=7CA4FF)
-![Java](https://img.shields.io/badge/Java-0D0D0D?style=flat-square&logo=openjdk&logoColor=7CA4FF)
-![PHP](https://img.shields.io/badge/PHP-0D0D0D?style=flat-square&logo=php&logoColor=7CA4FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=7CA4FF)
-![Python](https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=7CA4FF)
-![HTML](https://img.shields.io/badge/HTML-0D0D0D?style=flat-square&logo=html5&logoColor=7CA4FF)
-![CSS](https://img.shields.io/badge/CSS-0D0D0D?style=flat-square&logo=css3&logoColor=7CA4FF)
+<img src="assets/icons/c.svg" width="38" height="38" alt="C" title="C" />&nbsp;&nbsp;<img src="assets/icons/cplusplus.svg" width="38" height="38" alt="C++" title="C++" />&nbsp;&nbsp;<img src="assets/icons/csharp.svg" width="38" height="38" alt="C#" title="C#" />&nbsp;&nbsp;<img src="assets/icons/dart.svg" width="38" height="38" alt="Dart" title="Dart" />&nbsp;&nbsp;<img src="assets/icons/java.svg" width="38" height="38" alt="Java" title="Java" />&nbsp;&nbsp;<img src="assets/icons/php-light.svg" width="38" height="38" alt="PHP" title="PHP" />&nbsp;&nbsp;<img src="assets/icons/javascript-light.svg" width="38" height="38" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;<img src="assets/icons/python.svg" width="38" height="38" alt="Python" title="Python" />&nbsp;&nbsp;<img src="assets/icons/html5.svg" width="38" height="38" alt="HTML" title="HTML" />&nbsp;&nbsp;<img src="assets/icons/css3.svg" width="38" height="38" alt="CSS" title="CSS" />
+
+<br/>
 
 **Frameworks & Libraries**
 <br/>
-![Next.js](https://img.shields.io/badge/Next.js-0D0D0D?style=flat-square&logo=nextdotjs&logoColor=7CA4FF)
-![React](https://img.shields.io/badge/React-0D0D0D?style=flat-square&logo=react&logoColor=7CA4FF)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0D0D0D?style=flat-square&logo=dotnet&logoColor=7CA4FF)
-![Express.js](https://img.shields.io/badge/Express.js-0D0D0D?style=flat-square&logo=express&logoColor=7CA4FF)
-![Laravel](https://img.shields.io/badge/Laravel-0D0D0D?style=flat-square&logo=laravel&logoColor=7CA4FF)
-![Flutter](https://img.shields.io/badge/Flutter-0D0D0D?style=flat-square&logo=flutter&logoColor=7CA4FF)
-![Electron](https://img.shields.io/badge/Electron-0D0D0D?style=flat-square&logo=electron&logoColor=7CA4FF)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0D0D0D?style=flat-square&logo=bootstrap&logoColor=7CA4FF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D0D0D?style=flat-square&logo=tailwindcss&logoColor=7CA4FF)
+<img src="assets/icons/nextdotjs.svg" width="38" height="38" alt="Next.js" title="Next.js" />&nbsp;&nbsp;<img src="assets/icons/reactjs.svg" width="38" height="38" alt="React" title="React" />&nbsp;&nbsp;<img src="assets/icons/asp-net-core.svg" width="38" height="38" alt="ASP.NET Core" title="ASP.NET Core" />&nbsp;&nbsp;<img src="assets/icons/express.svg" width="38" height="38" alt="Express.js" title="Express.js" />&nbsp;&nbsp;<img src="assets/icons/laravel.svg" width="38" height="38" alt="Laravel" title="Laravel" />&nbsp;&nbsp;<img src="assets/icons/flutter.svg" width="38" height="38" alt="Flutter" title="Flutter" />&nbsp;&nbsp;<img src="assets/icons/electron.svg" width="38" height="38" alt="Electron" title="Electron" />&nbsp;&nbsp;<img src="assets/icons/bootstrap.svg" width="38" height="38" alt="Bootstrap" title="Bootstrap" />&nbsp;&nbsp;<img src="assets/icons/tailwind.svg" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS" />
+
+<br/>
 
 **Cloud & DevOps**
 <br/>
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D0D0D?style=flat-square&logo=githubactions&logoColor=7CA4FF)
-![Docker](https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=7CA4FF)
-![AWS](https://img.shields.io/badge/AWS-0D0D0D?style=flat-square)
-![GCP](https://img.shields.io/badge/Google_Cloud-0D0D0D?style=flat-square&logo=googlecloud&logoColor=7CA4FF)
-![Azure](https://img.shields.io/badge/Azure-0D0D0D?style=flat-square)
-![Render](https://img.shields.io/badge/Render-0D0D0D?style=flat-square&logo=render&logoColor=7CA4FF)
-![OCI](https://img.shields.io/badge/Oracle_Cloud-0D0D0D?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-0D0D0D?style=flat-square&logo=vercel&logoColor=7CA4FF)
-![Git](https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=7CA4FF)
-![GitHub](https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=7CA4FF)
+<img src="assets/icons/githubactions.svg" width="38" height="38" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;<img src="assets/icons/docker.svg" width="38" height="38" alt="Docker" title="Docker" />&nbsp;&nbsp;<img src="assets/icons/aws-light.svg" width="38" height="38" alt="AWS" title="AWS" />&nbsp;&nbsp;<img src="assets/icons/google-cloud.svg" width="38" height="38" alt="Google Cloud" title="Google Cloud" />&nbsp;&nbsp;<img src="assets/icons/microsoft-azure.svg" width="38" height="38" alt="Azure" title="Azure" />&nbsp;&nbsp;<img src="assets/icons/render.svg" width="38" height="38" alt="Render" title="Render" />&nbsp;&nbsp;<img src="assets/icons/oracle-cloud.svg" width="38" height="38" alt="Oracle Cloud" title="Oracle Cloud" />&nbsp;&nbsp;<img src="assets/icons/vercel-light.svg" width="38" height="38" alt="Vercel" title="Vercel" />&nbsp;&nbsp;<img src="assets/icons/git.svg" width="38" height="38" alt="Git" title="Git" />&nbsp;&nbsp;<img src="assets/icons/github.svg" width="38" height="38" alt="GitHub" title="GitHub" />
+
+<br/>
 
 **Data & Backend Services**
 <br/>
-![Firebase](https://img.shields.io/badge/Firebase-0D0D0D?style=flat-square&logo=firebase&logoColor=7CA4FF)
-![Supabase](https://img.shields.io/badge/Supabase-0D0D0D?style=flat-square&logo=supabase&logoColor=7CA4FF)
-![MongoDB](https://img.shields.io/badge/MongoDB-0D0D0D?style=flat-square&logo=mongodb&logoColor=7CA4FF)
-![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=flat-square&logo=mysql&logoColor=7CA4FF)
+<img src="assets/icons/firebase.svg" width="38" height="38" alt="Firebase" title="Firebase" />&nbsp;&nbsp;<img src="assets/icons/supabase.svg" width="38" height="38" alt="Supabase" title="Supabase" />&nbsp;&nbsp;<img src="assets/icons/mongodb.svg" width="38" height="38" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;<img src="assets/icons/mysql.svg" width="38" height="38" alt="MySQL" title="MySQL" />
+
+<br/>
 
 **Tools & Editors**
 <br/>
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-0D0D0D?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS_Code-0D0D0D?style=flat-square)
-![Sublime Text](https://img.shields.io/badge/Sublime_Text-0D0D0D?style=flat-square&logo=sublimetext&logoColor=7CA4FF)
-![Vim](https://img.shields.io/badge/Vim-0D0D0D?style=flat-square&logo=vim&logoColor=7CA4FF)
-![npm](https://img.shields.io/badge/npm-0D0D0D?style=flat-square&logo=npm&logoColor=7CA4FF)
-![Yarn](https://img.shields.io/badge/Yarn-0D0D0D?style=flat-square&logo=yarn&logoColor=7CA4FF)
-![Vite](https://img.shields.io/badge/Vite-0D0D0D?style=flat-square&logo=vite&logoColor=7CA4FF)
-![Gradle](https://img.shields.io/badge/Gradle-0D0D0D?style=flat-square&logo=gradle&logoColor=7CA4FF)
-![NuGet](https://img.shields.io/badge/NuGet-0D0D0D?style=flat-square&logo=nuget&logoColor=7CA4FF)
-![pip](https://img.shields.io/badge/pip-0D0D0D?style=flat-square&logo=pypi&logoColor=7CA4FF)
-![Sentry](https://img.shields.io/badge/Sentry-0D0D0D?style=flat-square&logo=sentry&logoColor=7CA4FF)
+<img src="assets/icons/visual-studio-2022.svg" width="38" height="38" alt="Visual Studio" title="Visual Studio" />&nbsp;&nbsp;<img src="assets/icons/visual-studio-code.svg" width="38" height="38" alt="VS Code" title="VS Code" />&nbsp;&nbsp;<img src="assets/icons/sublimetext.svg" width="38" height="38" alt="Sublime Text" title="Sublime Text" />&nbsp;&nbsp;<img src="assets/icons/vim.svg" width="38" height="38" alt="Vim" title="Vim" />&nbsp;&nbsp;<img src="assets/icons/npm.svg" width="38" height="38" alt="npm" title="npm" />&nbsp;&nbsp;<img src="assets/icons/yarn.svg" width="38" height="38" alt="Yarn" title="Yarn" />&nbsp;&nbsp;<img src="assets/icons/vite.svg" width="38" height="38" alt="Vite" title="Vite" />&nbsp;&nbsp;<img src="assets/icons/gradle.svg" width="38" height="38" alt="Gradle" title="Gradle" />&nbsp;&nbsp;<img src="assets/icons/nuget.svg" width="38" height="38" alt="NuGet" title="NuGet" />&nbsp;&nbsp;<img src="assets/icons/pip.svg" width="38" height="38" alt="pip" title="pip" />&nbsp;&nbsp;<img src="assets/icons/sentry-light.svg" width="38" height="38" alt="Sentry" title="Sentry" />
+
+<br/>
 
 **Design**
 <br/>
-![Figma](https://img.shields.io/badge/Figma-0D0D0D?style=flat-square&logo=figma&logoColor=7CA4FF)
-![Adobe XD](https://img.shields.io/badge/Adobe_XD-0D0D0D?style=flat-square&logo=adobexd&logoColor=7CA4FF)
+<img src="assets/icons/figma.svg" width="38" height="38" alt="Figma" title="Figma" />&nbsp;&nbsp;<img src="assets/icons/adobe-xd-svgrepo-com.svg" width="38" height="38" alt="Adobe XD" title="Adobe XD" />&nbsp;&nbsp;<img src="assets/icons/adobe-photoshop.svg" width="38" height="38" alt="Photoshop" title="Photoshop" />&nbsp;&nbsp;<img src="assets/icons/adobe-illustrator.svg" width="38" height="38" alt="Illustrator" title="Illustrator" />&nbsp;&nbsp;<img src="assets/icons/adobe-indesign.svg" width="38" height="38" alt="InDesign" title="InDesign" />
 
 </div>
 
