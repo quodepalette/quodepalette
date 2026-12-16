@@ -27,15 +27,6 @@
 
 Quode Palette is a professional web development studio that creates stunning, high-performance websites, and digital solutions for businesses, startups, and entrepreneurs.
 
-<table align="center" width="100%">
-<tr>
-<td align="center" width="25%"><h2>53+</h2><sub>PROJECTS COMPLETED</sub></td>
-<td align="center" width="25%"><h2>90%</h2><sub>CLIENT SATISFACTION</sub></td>
-<td align="center" width="25%"><h2>5+</h2><sub>YEARS EXPERIENCE</sub></td>
-<td align="center" width="25%"><h2>24/7</h2><sub>SUPPORT AVAILABLE</sub></td>
-</tr>
-</table>
-
 <br/>
 
 ## • Tech Stack
